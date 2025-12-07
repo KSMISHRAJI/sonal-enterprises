@@ -1,0 +1,1481 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<!-- Hero Section -->
+<!-- Hero Section -->
+<!-- Hero Section -->
+<section class="hero-section">
+    <div class="container">
+        <div class="hero-content">
+            
+            <!-- Company Name Badge -->
+            <div class="hero-badge mb-4">
+                <span class="badge-transport">
+                    <i class="fas fa-globe-americas me-2"></i>
+                    SONAL IMPORT EXPORT ENTERPRISES
+                </span>
+            </div>
+            
+            <h1 class="hero-title mb-4">
+                Premium Agricultural <span class="text-gradient">Products</span>
+            </h1>
+            
+            <p class="hero-subtitle mb-4">
+                Sourcing India's finest agricultural produce and delivering excellence worldwide with our comprehensive export solutions.
+            </p>
+
+            <!-- Key Features -->
+            <div class="key-features row justify-content-center mb-5">
+                <div class="col-md-3 col-6 mb-3">
+                    <div class="d-flex align-items-center justify-content-center">
+                        <div class="feature-icon me-2">
+                            <i class="fas fa-check-circle text-success fa-lg"></i>
+                        </div>
+                        <span>Quality Certified</span>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6 mb-3">
+                    <div class="d-flex align-items-center justify-content-center">
+                        <div class="feature-icon me-2">
+                            <i class="fas fa-shipping-fast text-primary fa-lg"></i>
+                        </div>
+                        <span>Timely Delivery</span>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6 mb-3">
+                    <div class="d-flex align-items-center justify-content-center">
+                        <div class="feature-icon me-2">
+                            <i class="fas fa-handshake text-warning fa-lg"></i>
+                        </div>
+                        <span>Trusted Partners</span>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6 mb-3">
+                    <div class="d-flex align-items-center justify-content-center">
+                        <div class="feature-icon me-2">
+                            <i class="fas fa-award text-danger fa-lg"></i>
+                        </div>
+                        <span>Global Standards</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CTA Buttons -->
+            <div class="cta-buttons">
+                <a href="#products" class="btn btn-primary-custom me-3 mb-3">
+                    <i class="fas fa-boxes me-2"></i>Explore Products
+                </a>
+                <a href="/contact/" class="btn btn-outline-custom mb-3">
+                    <i class="fas fa-file-export me-2"></i>Get Export Quote
+                </a>
+            </div>
+
+            <!-- Quick Stats -->
+            <div class="export-stats row justify-content-center mt-5 pt-4">
+                <div class="col-md-3 col-6 stat-item">
+                    <i class="fas fa-globe fa-2x mb-2" style="color: var(--accent);"></i>
+                    <h3 class="counter">50+</h3>
+                    <p>Countries Served</p>
+                </div>
+                <div class="col-md-3 col-6 stat-item">
+                    <i class="fas fa-ship fa-2x mb-2" style="color: var(--accent);"></i>
+                    <h3 class="counter">1000+</h3>
+                    <p>Shipments Monthly</p>
+                </div>
+                <div class="col-md-3 col-6 stat-item">
+                    <i class="fas fa-box fa-2x mb-2" style="color: var(--accent);"></i>
+                    <h3 class="counter">25+</h3>
+                    <p>Products Categories</p>
+                </div>
+                
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+    /* Logo Styling */
+    .client-logo {
+        max-height: 120px;
+        width: auto;
+        filter: drop-shadow(0 5px 15px rgba(0,0,0,0.4));
+        transition: transform 0.3s ease;
+    }
+    
+    .client-logo:hover {
+        transform: scale(1.03);
+    }
+    
+    /* If logo has white background, make it blend better */
+    .client-logo[src*="logo.jpg"] {
+        /* Adjust these filters based on actual logo appearance */
+        mix-blend-mode: lighten;
+        /* filter: brightness(1.1) contrast(1.1); */
+    }
+    
+    /* Hero Section Styles */
+    .hero-content {
+        position: relative;
+        z-index: 2;
+        max-width: 900px;
+        margin: 0 auto;
+    }
+    
+    .hero-title {
+        font-size: 3.2rem;
+        font-weight: 700;
+        line-height: 1.2;
+        margin-bottom: 1.5rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1.25rem;
+        opacity: 0.9;
+        line-height: 1.6;
+        margin-bottom: 2rem;
+    }
+    
+    .badge-transport {
+        background: rgba(255, 255, 255, 0.15);
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        padding: 12px 24px;
+        border-radius: 30px;
+        font-weight: 600;
+        font-size: 1.1rem;
+        display: inline-block;
+    }
+    
+    .key-features span {
+        color: white;
+        font-weight: 500;
+        font-size: 1rem;
+    }
+    
+    .feature-icon {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    .btn-primary-custom {
+        background: var(--accent);
+        border: none;
+        color: white;
+        padding: 14px 35px;
+        border-radius: 50px;
+        font-weight: 600;
+        font-size: 1.1rem;
+        transition: all 0.3s ease;
+    }
+    
+    .btn-primary-custom:hover {
+        background: var(--secondary);
+        transform: translateY(-3px);
+        box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    }
+    
+    .btn-outline-custom {
+        border: 2px solid white;
+        color: white;
+        background: transparent;
+        padding: 12px 33px;
+        border-radius: 50px;
+        font-weight: 600;
+        font-size: 1.1rem;
+        transition: all 0.3s ease;
+    }
+    
+    .btn-outline-custom:hover {
+        background: white;
+        color: var(--primary);
+        transform: translateY(-3px);
+        box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    }
+    
+    .text-gradient {
+        background: linear-gradient(45deg, var(--accent), #ffd166);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+    }
+    
+    .export-stats {
+        border-top: 1px solid rgba(255, 255, 255, 0.2);
+    }
+    
+    .stat-item {
+        text-align: center;
+        padding: 10px;
+    }
+    
+    .stat-item h3 {
+        font-size: 2.5rem;
+        font-weight: 700;
+        margin: 10px 0;
+        color: white;
+    }
+    
+    .stat-item p {
+        color: rgba(255, 255, 255, 0.8);
+        font-size: 0.9rem;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+    
+    .counter {
+        font-weight: 700;
+    }
+    
+    /* Responsive Design */
+    @media (max-width: 992px) {
+        .hero-title {
+            font-size: 2.6rem;
+        }
+        
+        .hero-subtitle {
+            font-size: 1.15rem;
+        }
+        
+        .client-logo {
+            max-height: 100px;
+        }
+    }
+    
+    @media (max-width: 768px) {
+        .hero-section {
+            padding: 80px 0;
+            min-height: 90vh;
+        }
+        
+        .hero-title {
+            font-size: 2.2rem;
+        }
+        
+        .hero-subtitle {
+            font-size: 1.1rem;
+        }
+        
+        .client-logo {
+            max-height: 80px;
+        }
+        
+        .badge-transport {
+            font-size: 1rem;
+            padding: 10px 20px;
+        }
+        
+        .key-features span {
+            font-size: 0.9rem;
+        }
+        
+        .stat-item h3 {
+            font-size: 2rem;
+        }
+        
+        .cta-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            align-items: center;
+        }
+        
+        .btn-primary-custom,
+        .btn-outline-custom {
+            width: 100%;
+            max-width: 300px;
+            margin: 0 !important;
+        }
+    }
+    
+    @media (max-width: 576px) {
+        .hero-title {
+            font-size: 1.9rem;
+        }
+        
+        .hero-subtitle {
+            font-size: 1rem;
+        }
+        
+        .client-logo {
+            max-height: 60px;
+        }
+        
+        .badge-transport {
+            font-size: 0.85rem;
+            padding: 8px 16px;
+        }
+        
+        .stat-item {
+            margin-bottom: 20px;
+        }
+        
+        .stat-item h3 {
+            font-size: 1.8rem;
+        }
+    }
+</style>
+
+<script>
+    // Counter animation
+    document.addEventListener('DOMContentLoaded', function() {
+        const counters = document.querySelectorAll('.counter');
+        
+        counters.forEach(counter => {
+            const target = parseInt(counter.textContent.replace('+', ''));
+            counter.textContent = '0+';
+            
+            const updateCounter = () => {
+                const current = parseInt(counter.textContent.replace('+', ''));
+                const increment = target / 200;
+                
+                if (current < target) {
+                    counter.textContent = Math.ceil(current + increment) + '+';
+                    setTimeout(updateCounter, 10);
+                } else {
+                    counter.textContent = target + '+';
+                }
+            };
+            
+            // Start counter when element is in viewport
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        updateCounter();
+                        observer.unobserve(entry.target);
+                    }
+                });
+            });
+            
+            observer.observe(counter);
+        });
+    });
+</script>
+
+
+
+
+<!-- Products Section -->
+<section id="products" class="py-5" style="background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="section-title">OUR PREMIUM PRODUCTS</h2>
+            <p class="text-muted">Finest quality agricultural produce, carefully selected and prepared for global markets</p>
+        </div>
+        
+        <div class="row g-4">
+            <!-- Rice Category -->
+            <div class="col-lg-4 col-md-6">
+                <div class="product-card h-100 hover-lift position-relative">
+                    <div class="product-image-container">
+                        <img src="/static/images/rice.jpg" 
+                             alt="Premium Basmati Rice" 
+                             class="product-main-image">
+                        <div class="product-badge">
+                            <span class="badge" style="background: #FF6B6B; color: white;">Most Popular</span>
+                        </div>
+                    </div>
+                    
+                    <div class="product-content p-4">
+                        
+                        <h4 class="mb-3">Premium Rice</h4>
+                        <p class="text-muted mb-3">Export-quality Basmati & Non-Basmati varieties, aged to perfection</p>
+                        
+                        <div class="product-types mb-4">
+                            <div class="d-flex flex-wrap gap-2 justify-content-center">
+                                <span class="badge-custom" style="background: #4CAF5020; color: #4CAF50;">
+                                    1121 Steam
+                                </span>
+                                <span class="badge-custom" style="background: #4CAF5020; color: #4CAF50;">
+                                    1121 Sella
+                                </span>
+                                <span class="badge-custom" style="background: #4CAF5020; color: #4CAF50;">
+                                    Sharbati
+                                </span>
+                                <span class="badge-custom" style="background: #4CAF5020; color: #4CAF50;">
+                                    Kolam
+                                </span>
+                                <span class="badge-custom" style="background: #4CAF5020; color: #4CAF50;">
+                                    Basmati
+                                </span>
+                            </div>
+                        </div>
+                        
+                        <div class="product-specs text-center mb-4">
+                            <small class="text-muted d-block mb-1">
+                                <i class="fas fa-certificate text-warning me-1"></i>
+                                ISO Certified
+                            </small>
+                            <small class="text-muted">
+                                <i class="fas fa-weight me-1"></i>
+                                1-50 Kg Packaging
+                            </small>
+                        </div>
+                        
+                        <a href="/products/?category=1" class="btn btn-primary-custom w-100">
+                            <i class="fas fa-box-open me-2"></i>View All Rice Products
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Vegetables Category -->
+            <div class="col-lg-4 col-md-6">
+                <div class="product-card h-100 hover-lift position-relative">
+                    <div class="product-image-container">
+                        <img src="/static/images/vegetables.jpg" 
+                             alt="Fresh Vegetables Export" 
+                             class="product-main-image">
+                        <div class="product-badge">
+                            <span class="badge bg-success">Fresh Daily</span>
+                        </div>
+                    </div>
+                    
+                    <div class="product-content p-4">
+                    
+                        <h4 class="mb-3">Fresh Vegetables</h4>
+                        <p class="text-muted mb-3">Farm-fresh, chemical-free vegetables with cold chain management</p>
+                        
+                        <div class="product-types mb-4">
+                            <div class="d-flex flex-wrap gap-2 justify-content-center">
+                                <span class="badge-custom" style="background: #FF980020; color: #FF9800;">
+                                    Onions
+                                </span>
+                                <span class="badge-custom" style="background: #FF980020; color: #FF9800;">
+                                    Tomatoes
+                                </span>
+                                <span class="badge-custom" style="background: #FF980020; color: #FF9800;">
+                                    Potatoes
+                                </span>
+                                <span class="badge-custom" style="background: #FF980020; color: #FF9800;">
+                                    Okra
+                                </span>
+                                <span class="badge-custom" style="background: #FF980020; color: #FF9800;">
+                                    Lemon
+                                </span>
+                                 <span class="badge-custom" style="background: #FF980020; color: #FF9800;">
+                                    Chillies
+                                </span>
+                            </div>
+                        </div>
+                        
+                        <div class="product-specs text-center mb-4">
+                            <small class="text-muted d-block mb-1">
+                                <i class="fas fa-snowflake text-info me-1"></i>
+                                Cold Storage
+                            </small>
+                            <small class="text-muted">
+                                <i class="fas fa-seedling text-success me-1"></i>
+                                Organic Options
+                            </small>
+                        </div>
+                        
+                        <a href="/products/?category=2" class="btn btn-primary-custom w-100">
+                            <i class="fas fa-leaf me-2"></i>View All Vegetables
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Fruits Category -->
+            <div class="col-lg-4 col-md-6">
+                <div class="product-card h-100 hover-lift position-relative">
+                    <div class="product-image-container">
+                        <img src="/static/images/fruits.jpg" 
+                             alt="Fresh Fruits Export" 
+                             class="product-main-image">
+                        <div class="product-badge">
+                            <span class="badge bg-danger">Seasonal</span>
+                        </div>
+                    </div>
+                    
+                    <div class="product-content p-4">
+                        
+                        <h4 class="mb-3">Fresh Fruits</h4>
+                        <p class="text-muted mb-3">Premium tropical and seasonal fruits, hand-picked at peak ripeness</p>
+                        
+                        <div class="product-types mb-4">
+                            <div class="d-flex flex-wrap gap-2 justify-content-center">
+                                <span class="badge-custom" style="background: #E91E6320; color: #E91E63;">
+                                    Alphonso Mangoes
+                                </span>
+                                <span class="badge-custom" style="background: #E91E6320; color: #E91E63;">
+                                    Bananas
+                                </span>
+                                <span class="badge-custom" style="background: #E91E6320; color: #E91E63;">
+                                    Pomegranates
+                                </span>
+                                <span class="badge-custom" style="background: #E91E6320; color: #E91E63;">
+                                    Grapes
+                                </span>
+                            </div>
+                        </div>
+                        
+                        <div class="product-specs text-center mb-4">
+                            <small class="text-muted d-block mb-1">
+                                <i class="fas fa-star text-warning me-1"></i>
+                                Premium Grade
+                            </small>
+                            <small class="text-muted">
+                                <i class="fas fa-tree text-success me-1"></i>
+                                Farm Direct
+                            </small>
+                        </div>
+                        
+                        <a href="/products/?category=3" class="btn btn-primary-custom w-100">
+                            <i class="fas fa-apple-alt me-2"></i>View All Fruits
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Coconut Products -->
+            <div class="col-lg-4 col-md-6">
+                <div class="product-card h-100 hover-lift position-relative">
+                    <div class="product-image-container">
+                        <img src="/static/images/coconut.jpg" 
+                             alt="Coconut Products" 
+                             class="product-main-image">
+                        <div class="product-badge">
+                            <span class="badge bg-warning text-dark">Organic</span>
+                        </div>
+                    </div>
+                    
+                    <div class="product-content p-4">
+                        
+                        <h4 class="mb-3">Coconut Products</h4>
+                        <p class="text-muted mb-3">Fresh and processed coconut in various forms for global markets</p>
+                        
+                        <div class="product-types mb-4">
+                            <div class="d-flex flex-wrap gap-2 justify-content-center">
+                                <span class="badge-custom" style="background: #79554820; color: #795548;">
+                                    Fresh Coconuts
+                                </span>
+                                <span class="badge-custom" style="background: #79554820; color: #795548;">
+                                    Coconut Oil
+                                </span>
+                                <span class="badge-custom" style="background: #79554820; color: #795548;">
+                                    Desiccated
+                                </span>
+                                <span class="badge-custom" style="background: #79554820; color: #795548;">
+                                    Coconut Milk
+                                </span>
+                            </div>
+                        </div>
+                        
+                        <div class="product-specs text-center mb-4">
+                            <small class="text-muted d-block mb-1">
+                                <i class="fas fa-recycle text-success me-1"></i>
+                                Sustainable
+                            </small>
+                            <small class="text-muted">
+                                <i class="fas fa-industry me-1"></i>
+                                Modern Processing
+                            </small>
+                        </div>
+                        
+                        <a href="/products/?category=4" class="btn btn-primary-custom w-100">
+                            <i class="fas fa-coconut me-2"></i>View Coconut Products
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Spices Category -->
+            <div class="col-lg-4 col-md-6">
+                <div class="product-card h-100 hover-lift position-relative">
+                    <div class="product-image-container">
+                        <img src="/static/images/spices.jpg" 
+                             alt="Indian Spices" 
+                             class="product-main-image">
+                        <div class="product-badge">
+                            <span class="badge bg-dark">Authentic</span>
+                        </div>
+                    </div>
+                    
+                    <div class="product-content p-4">
+                        
+                        <h4 class="mb-3">Indian Spices</h4>
+                        <p class="text-muted mb-3">Authentic Indian spices and masalas, sourced directly from growers</p>
+                        
+                        <div class="product-types mb-4">
+                            <div class="d-flex flex-wrap gap-2 justify-content-center">
+                                <span class="badge-custom" style="background: #FF572220; color: #FF5722;">
+                                    Turmeric
+                                </span>
+                                <span class="badge-custom" style="background: #FF572220; color: #FF5722;">
+                                    Cumin Seeds
+                                </span>
+                                <span class="badge-custom" style="background: #FF572220; color: #FF5722;">
+                                    Coriander
+                                </span>
+                                <span class="badge-custom" style="background: #FF572220; color: #FF5722;">
+                                    Cardamom
+                                </span>
+                            </div>
+                        </div>
+                        
+                        <div class="product-specs text-center mb-4">
+                            <small class="text-muted d-block mb-1">
+                                <i class="fas fa-fire text-danger me-1"></i>
+                                High Pungency
+                            </small>
+                            <small class="text-muted">
+                                <i class="fas fa-filter text-primary me-1"></i>
+                                Pure & Clean
+                            </small>
+                        </div>
+                        
+                        <a href="/products/?category=5" class="btn btn-primary-custom w-100">
+                            <i class="fas fa-pepper-hot me-2"></i>View All Spices
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Pulses Category -->
+            <div class="col-lg-4 col-md-6">
+                <div class="product-card h-100 hover-lift position-relative">
+                    <div class="product-image-container">
+                        <img src="/static/images/pulses.png" 
+                             alt="Pulses & Daal" 
+                             class="product-main-image">
+                        <div class="product-badge">
+                            <span class="badge bg-info">High Protein</span>
+                        </div>
+                    </div>
+                    
+                    <div class="product-content p-4">
+                       
+                        <h4 class="mb-3">Pulses & Daal</h4>
+                        <p class="text-muted mb-3">High-quality pulses and lentils, rich in protein and nutrients</p>
+                        
+                        <div class="product-types mb-4">
+                            <div class="d-flex flex-wrap gap-2 justify-content-center">
+                                <span class="badge-custom" style="background: #8BC34A20; color: #8BC34A;">
+                                    Toor Daal
+                                </span>
+                                <span class="badge-custom" style="background: #8BC34A20; color: #8BC34A;">
+                                    Moong Daal
+                                </span>
+                                <span class="badge-custom" style="background: #8BC34A20; color: #8BC34A;">
+                                    Chana Daal
+                                </span>
+                                <span class="badge-custom" style="background: #8BC34A20; color: #8BC34A;">
+                                    Urad Daal
+                                </span>
+                            </div>
+                        </div>
+                        
+                        <div class="product-specs text-center mb-4">
+                            <small class="text-muted d-block mb-1">
+                                <i class="fas fa-dumbbell text-secondary me-1"></i>
+                                High Protein
+                            </small>
+                            <small class="text-muted">
+                                <i class="fas fa-heart text-danger me-1"></i>
+                                Heart Healthy
+                            </small>
+                        </div>
+                        
+                        <a href="/products/?category=6" class="btn btn-primary-custom w-100">
+                            <i class="fas fa-seedling me-2"></i>View All Pulses
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+    /* Product Card Enhanced Styles */
+    .product-card {
+        background: white;
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        transition: all 0.3s ease;
+        display: flex;
+        flex-direction: column;
+    }
+    
+    .product-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    }
+    
+    /* Product Image Container */
+    .product-image-container {
+        position: relative;
+        height: 250px;
+        overflow: hidden;
+    }
+    
+    .product-main-image {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.5s ease;
+    }
+    
+    .product-card:hover .product-main-image {
+        transform: scale(1.05);
+    }
+    
+    /* Product Badge */
+   
+    /* Fix for Product Badge Background */
+    .product-badge .badge {
+        font-size: 0.7rem;
+        padding: 5px 12px;
+        border-radius: 20px;
+        font-weight: 600;
+        letter-spacing: 0.5px;
+        text-shadow: 0 1px 2px rgba(0,0,0,0.2);
+        box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    }
+    
+    /* Specific badge colors for better visibility */
+    .product-badge .badge[style*="background: #FF6B6B"] {
+        background: #FF6B6B !important;
+        color: white !important;
+        border: 1px solid #ff5252;
+    }
+    
+    .product-badge .bg-success {
+        background: #28a745 !important;
+        color: white !important;
+    }
+    
+    .product-badge .bg-danger {
+        background: #dc3545 !important;
+        color: white !important;
+    }
+    
+    .product-badge .bg-warning {
+        background: #ffc107 !important;
+        color: #212529 !important;
+    }
+    
+    .product-badge .bg-dark {
+        background: #343a40 !important;
+        color: white !important;
+    }
+    
+    .product-badge .bg-info {
+        background: #17a2b8 !important;
+        color: white !important;
+    }
+    
+    /* Ensure badges stand out on images */
+    .product-badge {
+        position: absolute;
+        top: 15px;
+        right: 15px;
+        z-index: 2;
+        text-shadow: 0 1px 3px rgba(0,0,0,0.3);
+    }
+    
+    /* Rest of your existing styles remain the same */
+    .product-card {
+        background: white;
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        transition: all 0.3s ease;
+        display: flex;
+        flex-direction: column;
+    }
+    
+    .product-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    }
+    
+    .product-image-container {
+        position: relative;
+        height: 250px;
+        overflow: hidden;
+    }
+    
+    .product-main-image {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.5s ease;
+    }
+    
+    .product-card:hover .product-main-image {
+        transform: scale(1.05);
+    }
+    
+    .product-content {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+    }
+    
+    .product-types {
+        flex: 1;
+    }
+    
+    .badge-custom {
+        padding: 5px 12px;
+        border-radius: 20px;
+        font-size: 0.85rem;
+        font-weight: 500;
+        display: inline-block;
+        margin: 2px;
+    }
+    
+    .product-specs {
+        border-top: 1px solid #eee;
+        padding-top: 15px;
+        margin-top: auto;
+    }
+    
+    /* Responsive Design */
+    @media (max-width: 768px) {
+        .product-image-container {
+            height: 200px;
+        }
+        
+        .product-badge .badge {
+            font-size: 0.6rem;
+            padding: 4px 10px;
+        }
+        
+        .product-content {
+            padding: 20px;
+        }
+    }
+</style>
+</style>
+
+<script>
+    // Quick View Button Functionality
+    document.addEventListener('DOMContentLoaded', function() {
+        const quickViewButtons = document.querySelectorAll('.quick-view-btn');
+        
+        quickViewButtons.forEach(button => {
+            button.addEventListener('click', function(e) {
+                e.preventDefault();
+                e.stopPropagation();
+                
+                const category = this.getAttribute('data-category');
+                
+                // Show a quick view modal or redirect to category page
+                // For now, we'll scroll to the category section
+                const targetSection = document.getElementById('products');
+                if (targetSection) {
+                    targetSection.scrollIntoView({ behavior: 'smooth' });
+                }
+                
+                // You can add a modal popup here for quick view
+                console.log(`Quick view requested for ${category}`);
+                
+                // Example modal trigger (uncomment if you have a modal):
+                // const modal = new bootstrap.Modal(document.getElementById('quickViewModal'));
+                // modal.show();
+            });
+        });
+    });
+</script>
+
+<!-- Clean Logistics Solutions Section -->
+<section class="py-6">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold mb-3" style="color: #2c3e50;">COMPREHENSIVE LOGISTICS SOLUTIONS</h2>
+            <p class="text-muted fs-5">End-to-end supply chain management for agricultural exports</p>
+        </div>
+        
+        <div class="row g-4">
+            <!-- Air Freight Card -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 border-0 shadow-sm hover-lift p-0 overflow-hidden">
+                    <!-- Add your image here -->
+                    <div class="transport-image" style="height: 180px; background: #e3f2fd url('/static/images/airplane.jpg') center/cover;">
+                        
+                    </div>
+                    <div class="card-body text-center p-4">
+                        
+                        <h4 class="fw-bold mb-3" style="color: #2c3e50;">Air Freight</h4>
+                        <p class="text-muted mb-4">Express delivery for perishable goods</p>
+                        
+                        <div class="features-list mb-4">
+                            <div class="d-flex align-items-center justify-content-start mb-3">
+                                <i class="fas fa-check-circle me-3" style="color: #2196F3;"></i>
+                                <span class="text-start">2-7 Days Delivery</span>
+                            </div>
+                            <div class="d-flex align-items-center justify-content-start mb-3">
+                                <i class="fas fa-snowflake me-3" style="color: #2196F3;"></i>
+                                <span class="text-start">Temperature Controlled</span>
+                            </div>
+                            <div class="d-flex align-items-center justify-content-start mb-3">
+                                <i class="fas fa-map-marker-alt me-3" style="color: #2196F3;"></i>
+                                <span class="text-start">Real-time Tracking</span>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-4 pt-3 border-top">
+                            <span class="badge rounded-pill px-3 py-2" style="background: #e3f2fd; color: #2196F3;">
+                                <i class="fas fa-clock me-1"></i>Available 24/7
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Sea Shipping Card -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 border-0 shadow-sm hover-lift p-0 overflow-hidden">
+                    <!-- Add your image here -->
+                    <div class="transport-image" style="height: 180px; background: #e8eaf6 url('/static/images/ship.jpg') center/cover;">
+                        <!-- Placeholder if no image -->
+                       
+                    </div>
+                    <div class="card-body text-center p-4">
+                        
+                        <h4 class="fw-bold mb-3" style="color: #2c3e50;">Sea Shipping</h4>
+                        <p class="text-muted mb-4">Cost-effective bulk transportation</p>
+                        
+                        <div class="features-list mb-4">
+                            <div class="d-flex align-items-center justify-content-start mb-3">
+                                <i class="fas fa-check-circle me-3" style="color: #3F51B5;"></i>
+                                <span class="text-start">20FT/40FT Containers</span>
+                            </div>
+                            <div class="d-flex align-items-center justify-content-start mb-3">
+                                <i class="fas fa-temperature-low me-3" style="color: #3F51B5;"></i>
+                                <span class="text-start">Refrigerated Options</span>
+                            </div>
+                            <div class="d-flex align-items-center justify-content-start mb-3">
+                                <i class="fas fa-globe-americas me-3" style="color: #3F51B5;"></i>
+                                <span class="text-start">Global Coverage</span>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-4 pt-3 border-top">
+                            <span class="badge rounded-pill px-3 py-2" style="background: #e8eaf6; color: #3F51B5;">
+                                <i class="fas fa-clock me-1"></i>Available 24/7
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Land Transport Card -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 border-0 shadow-sm hover-lift p-0 overflow-hidden">
+                    <!-- Add your image here -->
+                    <div class="transport-image" style="height: 180px; background: #e8f5e9 url('/static/images/truck.jpg') center/cover;">
+                        <!-- Placeholder if no image -->
+                        
+                    </div>
+                    <div class="card-body text-center p-4">
+                        
+                        <h4 class="fw-bold mb-3" style="color: #2c3e50;">Land Transport</h4>
+                        <p class="text-muted mb-4">Reliable domestic & cross-border logistics</p>
+                        
+                        <div class="features-list mb-4">
+                            <div class="d-flex align-items-center justify-content-start mb-3">
+                                <i class="fas fa-check-circle me-3" style="color: #4CAF50;"></i>
+                                <span class="text-start">Door-to-Door Service</span>
+                            </div>
+                            <div class="d-flex align-items-center justify-content-start mb-3">
+                                <i class="fas fa-truck-loading me-3" style="color: #4CAF50;"></i>
+                                <span class="text-start">Refrigerated Trucks</span>
+                            </div>
+                            <div class="d-flex align-items-center justify-content-start mb-3">
+                                <i class="fas fa-passport me-3" style="color: #4CAF50;"></i>
+                                <span class="text-start">Cross-border Expertise</span>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-4 pt-3 border-top">
+                            <span class="badge rounded-pill px-3 py-2" style="background: #e8f5e9; color: #4CAF50;">
+                                <i class="fas fa-clock me-1"></i>Available 24/7
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Additional Services - Navy Blue Background -->
+        <div class="row mt-5">
+            <div class="col-12">
+                <div class="p-4 p-lg-5 rounded-3" style="background: linear-gradient(135deg, #0d2a53 0%, #1a365d 100%); color: white;">
+                    <div class="row align-items-center">
+                        <div class="col-lg-8">
+                            <h4 class="fw-bold mb-3">
+                                <i class="fas fa-star me-2" style="color: #FFC107;"></i>
+                                Complete Export Solutions
+                            </h4>
+                            <p class="mb-4 opacity-90">
+                                From documentation to final delivery, we manage every step with precision and expertise.
+                            </p>
+                            
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <div class="d-flex align-items-start">
+                                        <div class="me-3 mt-1">
+                                            <div class="rounded-circle p-2" style="background: rgba(255, 255, 255, 0.1);">
+                                                <i class="fas fa-file-contract" style="color: #90caf9;"></i>
+                                            </div>
+                                        </div>
+                                        <div>
+                                            <h6 class="fw-bold mb-1">Customs Clearance</h6>
+                                            <p class="small mb-0 opacity-80">Seamless customs processing worldwide</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-6">
+                                    <div class="d-flex align-items-start">
+                                        <div class="me-3 mt-1">
+                                            <div class="rounded-circle p-2" style="background: rgba(255, 255, 255, 0.1);">
+                                                <i class="fas fa-clipboard-check" style="color: #90caf9;"></i>
+                                            </div>
+                                        </div>
+                                        <div>
+                                            <h6 class="fw-bold mb-1">Export Documentation</h6>
+                                            <p class="small mb-0 opacity-80">Complete paperwork management</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-6">
+                                    <div class="d-flex align-items-start">
+                                        <div class="me-3 mt-1">
+                                            <div class="rounded-circle p-2" style="background: rgba(255, 255, 255, 0.1);">
+                                                <i class="fas fa-snowflake" style="color: #90caf9;"></i>
+                                            </div>
+                                        </div>
+                                        <div>
+                                            <h6 class="fw-bold mb-1">Cold Chain Management</h6>
+                                            <p class="small mb-0 opacity-80">Temperature-controlled logistics</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-6">
+                                    <div class="d-flex align-items-start">
+                                        <div class="me-3 mt-1">
+                                            <div class="rounded-circle p-2" style="background: rgba(255, 255, 255, 0.1);">
+                                                <i class="fas fa-shield-alt" style="color: #90caf9;"></i>
+                                            </div>
+                                        </div>
+                                        <div>
+                                            <h6 class="fw-bold mb-1">Cargo Insurance</h6>
+                                            <p class="small mb-0 opacity-80">Full protection for your shipment</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-lg-4 text-center mt-4 mt-lg-0">
+                            <div class="p-4 rounded-3 bg-white shadow-sm">
+                                <div class="p-3 bg-light rounded-circle d-inline-flex align-items-center justify-content-center mb-3"
+                                     style="width: 100px; height: 100px;">
+                                    <i class="fas fa-award fa-3x" style="color: #2196F3;"></i>
+                                </div>
+                                <h5 class="fw-bold mb-2" style="color: #2c3e50;">Certified Export Partners</h5>
+                                <p class="text-muted small mb-0">
+                                    ISO | HACCP | GLOBALG.A.P
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+    /* Simple clean styles */
+    .icon-circle {
+        width: 80px;
+        height: 80px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto;
+        transition: transform 0.3s ease;
+    }
+    
+    .hover-lift {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    
+    .hover-lift:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1) !important;
+    }
+    
+    .card {
+        border-radius: 12px !important;
+    }
+    
+    .transport-image {
+        position: relative;
+    }
+    
+    .py-6 {
+        padding-top: 4rem !important;
+        padding-bottom: 4rem !important;
+    }
+    
+    .rounded-3 {
+        border-radius: 16px !important;
+    }
+</style>
+
+<!-- Gallery Section -->
+<!--<section class="py-5" style="background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="section-title">OUR WORK IN ACTION</h2>
+            <p class="text-muted">Quality products, professional packaging, and timely delivery</p>
+        </div>
+        
+        <div class="row g-4">
+            <div class="col-md-3 col-6">
+                <div class="gallery-item position-relative overflow-hidden rounded-3">
+                    <img src="/static/images/vegetables.jpg" class="img-fluid gallery-img" alt="Fresh Vegetables" 
+                         style="height: 250px; width: 100%; object-fit: cover;">
+                    <div class="gallery-overlay">
+                        <h6 class="text-white mb-0">Fresh Vegetables</h6>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 col-6">
+                <div class="gallery-item position-relative overflow-hidden rounded-3">
+                    <img src="https://images.unsplash.com/photo-1586201375761-83865001e31c" class="img-fluid gallery-img" alt="Rice Processing" 
+                         style="height: 250px; width: 100%; object-fit: cover;">
+                    <div class="gallery-overlay">
+                        <h6 class="text-white mb-0">Rice Processing</h6>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 col-6">
+                <div class="gallery-item position-relative overflow-hidden rounded-3">
+                    <img src="/static/images/spices.jpg" class="img-fluid gallery-img" alt="Spices Collection" 
+                         style="height: 250px; width: 100%; object-fit: cover;">
+                    <div class="gallery-overlay">
+                        <h6 class="text-white mb-0">Spices Collection</h6>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 col-6">
+                <div class="gallery-item position-relative overflow-hidden rounded-3">
+                    <img src="https://images.unsplash.com/photo-1526318472351-c75fcf070305" class="img-fluid gallery-img" alt="Packaging" 
+                         style="height: 250px; width: 100%; object-fit: cover;">
+                    <div class="gallery-overlay">
+                        <h6 class="text-white mb-0">Packaging</h6>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>-->
+
+<!-- CTA Section -->
+<section class="py-5" style="background: linear-gradient(135deg, var(--primary) 0%, #1a2a4a 100%);">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-8">
+                <h3 class="text-white mb-3">Ready to Export Agricultural Products?</h3>
+                <p class="text-light mb-0">Get competitive quotes and expert guidance for your export needs.</p>
+            </div>
+            <div class="col-lg-4 text-lg-end text-center">
+                <a href="/contact/" class="btn btn-primary-custom me-2">
+                    <i class="fas fa-envelope me-2"></i>Get Quote
+                </a>
+                <a href="https://wa.me/919819140302" target="_blank" class="btn btn-success">
+                    <i class="fab fa-whatsapp me-2"></i>Chat Now
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section - Enhanced -->
+<section class="py-6 bg-gradient-light">
+    <div class="container">
+        <div class="text-center mb-6">
+            <h2 class="section-title fw-bold text-gradient">GET IN TOUCH</h2>
+            <p class="text-muted fs-5">Connect with us for premium agricultural exports</p>
+            <div class="divider mx-auto" style="width: 100px; height: 3px; background: linear-gradient(90deg, #28a745, #20c997);"></div>
+        </div>
+        
+        <div class="row g-4">
+            <!-- Phone Card -->
+            <div class="col-lg-4 col-md-6">
+                <div class="contact-card-advanced text-center p-5 h-100 shadow-hover rounded-4 border-0"
+                     style="background: linear-gradient(135deg, #f8f9ff 0%, #e8f4ff 100%);">
+                    <div class="contact-icon mb-4">
+                        <div class="icon-circle-lg pulse-animation" 
+                             style="background: linear-gradient(135deg, #007bff, #6610f2); box-shadow: 0 8px 25px rgba(102, 16, 242, 0.2);">
+                            <i class="fas fa-phone-alt fa-2x text-white"></i>
+                        </div>
+                    </div>
+                    <h4 class="mb-3 fw-bold" style="color: #2c3e50;">Call Directly</h4>
+                    <p class="text-secondary mb-3 fs-5 fw-medium">+91 982 362 0372</p>
+                    <p class="text-muted small mb-4">Available Mon-Sat: 9AM - 7PM</p>
+                    <a href="tel:+919823620372" class="btn btn-primary btn-lg px-4 rounded-pill shadow-sm w-75">
+                        <i class="fas fa-phone-alt me-2"></i>Call Now
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Email Card -->
+            <div class="col-lg-4 col-md-6">
+                <div class="contact-card-advanced text-center p-5 h-100 shadow-hover rounded-4 border-0"
+                     style="background: linear-gradient(135deg, #fff9f0 0%, #fff0e6 100%);">
+                    <div class="contact-icon mb-4">
+                        <div class="icon-circle-lg" 
+                             style="background: linear-gradient(135deg, #fd7e14, #ff6b6b); box-shadow: 0 8px 25px rgba(253, 126, 20, 0.2);">
+                            <i class="fas fa-envelope-open-text fa-2x text-white"></i>
+                        </div>
+                    </div>
+                    <h4 class="mb-3 fw-bold" style="color: #2c3e50;">Email Us</h4>
+                    <p class="text-secondary mb-3 fs-5 fw-medium">{{ company_info.email }}</p>
+                    <p class="text-muted small mb-4">Response within 24 hours</p>
+                    <a href="mailto:{{ company_info.email }}" class="btn btn-warning btn-lg px-4 rounded-pill shadow-sm w-75"
+                       style="background: linear-gradient(135deg, #fd7e14, #ff922b); border: none; color: white;">
+                        <i class="fas fa-paper-plane me-2"></i>Send Email
+                    </a>
+                </div>
+            </div>
+            
+            <!-- WhatsApp Card -->
+            <div class="col-lg-4 col-md-6">
+                <div class="contact-card-advanced text-center p-5 h-100 shadow-hover rounded-4 border-0"
+                     style="background: linear-gradient(135deg, #f0fff4 0%, #e6fff0 100%);">
+                    <div class="contact-icon mb-4">
+                        <div class="icon-circle-lg pulse-animation" 
+                             style="background: linear-gradient(135deg, #25d366, #128c7e); box-shadow: 0 8px 25px rgba(37, 211, 102, 0.25);">
+                            <i class="fab fa-whatsapp fa-2x text-white"></i>
+                        </div>
+                    </div>
+                    <h4 class="mb-3 fw-bold" style="color: #2c3e50;">WhatsApp</h4>
+                    <p class="text-secondary mb-3 fs-5 fw-medium">+91 981 914 0302</p>
+                    <p class="text-muted small mb-4">Instant business queries</p>
+                    <a href="https://wa.me/919819140302" target="_blank" 
+                       class="btn btn-success btn-lg px-4 rounded-pill shadow-sm w-75"
+                       style="background: linear-gradient(135deg, #25d366, #128c7e); border: none;">
+                        <i class="fab fa-whatsapp me-2"></i>Chat Now
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        
+    </div>
+</section>
+
+<!-- Add this CSS to your stylesheet -->
+<style>
+    .bg-gradient-light {
+        background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    }
+    
+    .text-gradient {
+        background: linear-gradient(90deg, #28a745, #20c997);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+    }
+    
+    .icon-circle-lg {
+        width: 80px;
+        height: 80px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto;
+        transition: transform 0.3s ease;
+    }
+    
+    .contact-card-advanced:hover .icon-circle-lg {
+        transform: translateY(-5px) scale(1.05);
+    }
+    
+    .shadow-hover {
+        transition: all 0.3s ease;
+        border: 1px solid rgba(0,0,0,0.05);
+    }
+    
+    .shadow-hover:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1) !important;
+    }
+    
+    .pulse-animation {
+        animation: pulse 2s infinite;
+    }
+    
+    @keyframes pulse {
+        0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.4); }
+        70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+        100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+    }
+    
+    .btn-lg {
+        padding: 0.75rem 1.5rem;
+        font-weight: 600;
+    }
+    
+    .rounded-4 {
+        border-radius: 1rem !important;
+    }
+    
+    .py-6 {
+        padding-top: 5rem !important;
+        padding-bottom: 5rem !important;
+    }
+    
+    .mb-6 {
+        margin-bottom: 4rem !important;
+    }
+</style>
+
+<style>
+    /* Additional Styles for Enhanced Design */
+    .text-gradient {
+        background: linear-gradient(45deg, var(--secondary), var(--accent));
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+    }
+    
+    .hero-badge .badge-transport {
+        background: rgba(255, 255, 255, 0.15);
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        padding: 10px 20px;
+        border-radius: 25px;
+        font-weight: 500;
+    }
+    
+    .icon-circle {
+        width: 80px;
+        height: 80px;
+        border-radius: 50%;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        border: 2px solid;
+        margin-bottom: 1rem;
+    }
+    
+    .icon-circle-lg {
+        width: 100px;
+        height: 100px;
+        border-radius: 50%;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 1.5rem;
+    }
+    
+    .hover-lift {
+        transition: all 0.3s ease;
+    }
+    
+    .hover-lift:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 20px 40px rgba(0,0,0,0.1) !important;
+    }
+    
+    .gallery-item {
+        position: relative;
+        overflow: hidden;
+        border-radius: 15px;
+    }
+    
+    .gallery-overlay {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        background: linear-gradient(transparent, rgba(0,0,0,0.8));
+        padding: 20px;
+        transform: translateY(100%);
+        transition: transform 0.3s ease;
+    }
+    
+    .gallery-item:hover .gallery-overlay {
+        transform: translateY(0);
+    }
+    
+    .transport-card, .contact-card {
+        border: 1px solid var(--card);
+        border-radius: 20px;
+        background: white;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    }
+    
+    .service-highlights {
+        box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+    }
+    
+    .counter {
+        font-size: 2.5rem;
+        font-weight: 700;
+        background: linear-gradient(45deg, var(--secondary), var(--accent));
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+    }
+    
+    .product-card {
+        border: 1px solid var(--card);
+        border-radius: 20px;
+        background: white;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    }
+</style>
+
+<script>
+    // Counter animation
+    document.addEventListener('DOMContentLoaded', function() {
+        const counters = document.querySelectorAll('.counter');
+        
+        counters.forEach(counter => {
+            const target = parseInt(counter.textContent.replace('+', ''));
+            counter.textContent = '0+';
+            
+            const updateCounter = () => {
+                const current = parseInt(counter.textContent.replace('+', ''));
+                const increment = target / 200;
+                
+                if (current < target) {
+                    counter.textContent = Math.ceil(current + increment) + '+';
+                    setTimeout(updateCounter, 10);
+                } else {
+                    counter.textContent = target + '+';
+                }
+            };
+            
+            // Start counter when element is in viewport
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        updateCounter();
+                        observer.unobserve(entry.target);
+                    }
+                });
+            });
+            
+            observer.observe(counter);
+        });
+    });
+</script>
+{% endblock %}

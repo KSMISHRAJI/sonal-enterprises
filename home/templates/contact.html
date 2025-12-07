@@ -1,0 +1,811 @@
+{% extends 'base.html' %}
+
+{% block title %}Contact Us - SONAL ENTERPRISES{% endblock %}
+
+{% block content %}
+<!-- Contact Hero Section -->
+<section class="contact-hero-section py-5">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6">
+                <div class="hero-content">
+                    <div class="hero-badge mb-4">
+                        <span class="badge-transport">
+                            <i class="fas fa-headset me-2"></i>24/7 Export Support
+                        </span>
+                    </div>
+                    <h1 class="hero-title mb-3">Let's Grow Your <span class="text-gradient">Business</span> Together</h1>
+                    <p class="hero-subtitle mb-4">Get expert guidance for agricultural exports, bulk orders, and custom requirements.</p>
+                    
+                    <div class="d-flex flex-wrap gap-3">
+                        <a href="#contact-form" class="btn btn-primary-custom">
+                            <i class="fas fa-paper-plane me-2"></i>Send Message
+                        </a>
+                        <a href="https://wa.me/{{ company_info.whatsapp_number }}" target="_blank" class="btn btn-success">
+                            <i class="fab fa-whatsapp me-2"></i>WhatsApp Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="contact-stats">
+                    <div class="row g-4">
+                        <div class="col-6">
+                            <div class="stat-card text-center p-3">
+                                <div class="stat-icon mb-2">
+                                    <i class="fas fa-clock fa-2x text-accent"></i>
+                                </div>
+                                <h4 class="fw-bold mb-1">24 Hours</h4>
+                                <p class="text-muted mb-0">Response Time</p>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="stat-card text-center p-3">
+                                <div class="stat-icon mb-2">
+                                    <i class="fas fa-globe fa-2x text-accent"></i>
+                                </div>
+                                <h4 class="fw-bold mb-1">50+</h4>
+                                <p class="text-muted mb-0">Countries Served</p>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="stat-card text-center p-3">
+                                <div class="stat-icon mb-2">
+                                    <i class="fas fa-ship fa-2x text-accent"></i>
+                                </div>
+                                <h4 class="fw-bold mb-1">1000+</h4>
+                                <p class="text-muted mb-0">Shipments</p>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="stat-card text-center p-3">
+                                <div class="stat-icon mb-2">
+                                    <i class="fas fa-users fa-2x text-accent"></i>
+                                </div>
+                                <h4 class="fw-bold mb-1">100%</h4>
+                                <p class="text-muted mb-0">Client Satisfaction</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Information Cards -->
+<section class="py-5">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6">
+                <div class="contact-method-card text-center p-4 h-100">
+                    <div class="method-icon mb-3">
+                        <div class="icon-circle-lg" style="background: #2196F320;">
+                            <i class="fas fa-phone fa-2x text-primary"></i>
+                        </div>
+                    </div>
+                    <h4 class="mb-3">Call Us</h4>
+                    <p class="text-muted mb-3">Speak directly with our export specialists</p>
+                    <div class="contact-info">
+                        <h5 class="text-primary mb-2">{{ company_info.phone }}</h5>
+                        <a href="tel:{{ company_info.phone|cut:' ' }}" class="btn btn-primary-custom btn-sm">
+                            <i class="fas fa-phone me-1"></i>Call Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 col-md-6">
+                <div class="contact-method-card text-center p-4 h-100">
+                    <div class="method-icon mb-3">
+                        <div class="icon-circle-lg" style="background: #4CAF5020;">
+                            <i class="fab fa-whatsapp fa-2x text-success"></i>
+                        </div>
+                    </div>
+                    <h4 class="mb-3">WhatsApp</h4>
+                    <p class="text-muted mb-3">Quick chat for instant quotes and support</p>
+                    <div class="contact-info">
+                        <h5 class="text-success mb-2">+91 981 914 0302</h5>
+                        <div class="d-flex gap-2 justify-content-center">
+                            <a href="https://wa.me/{{ company_info.whatsapp_number }}?text=Hi%20SONAL%20ENTERPRISES%2C%20I%20would%20like%20to%20know%20more%20about%20your%20products" 
+                               target="_blank" class="btn btn-success btn-sm">
+                                <i class="fab fa-whatsapp me-1"></i>Chat Now
+                            </a>
+                            <a href="https://wa.me/{{ company_info.whatsapp_number }}?text=Hi%2C%20I%20need%20price%20quotation%20for%20your%20products" 
+                               target="_blank" class="btn btn-outline-success btn-sm">
+                                <i class="fas fa-file-invoice me-1"></i>Get Quote
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 col-md-6">
+                <div class="contact-method-card text-center p-4 h-100">
+                    <div class="method-icon mb-3">
+                        <div class="icon-circle-lg" style="background: #FF980020;">
+                            <i class="fas fa-envelope fa-2x text-warning"></i>
+                        </div>
+                    </div>
+                    <h4 class="mb-3">Email Us</h4>
+                    <p class="text-muted mb-3">For detailed inquiries and documentation</p>
+                    <div class="contact-info">
+                        <h5 class="text-warning mb-2">{{ company_info.email }}</h5>
+                        <a href="mailto:{{ company_info.email }}" class="btn btn-warning btn-sm text-white">
+                            <i class="fas fa-envelope me-1"></i>Send Email
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Form Section -->
+<section id="contact-form" class="py-5 bg-light">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto">
+                <div class="contact-form-wrapper">
+                    <div class="text-center mb-5">
+                        <h2 class="section-title">Send Us a Message</h2>
+                        <p class="text-muted">Fill out the form below and we'll get back to you within 24 hours</p>
+                    </div>
+
+                    {% if messages %}
+                    <div class="alert-container">
+                        {% for message in messages %}
+                        <div class="alert {% if message.tags == 'error' %}alert-danger{% else %}alert-success{% endif %} alert-dismissible fade show" role="alert">
+                            <div class="d-flex align-items-center">
+                                <i class="fas {% if message.tags == 'error' %}fa-exclamation-circle{% else %}fa-check-circle{% endif %} me-2"></i>
+                                <span>{{ message }}</span>
+                            </div>
+                            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                        </div>
+                        {% endfor %}
+                    </div>
+                    {% endif %}
+
+                    <form method="POST" class="row g-4" id="contactForm">
+                        {% csrf_token %}
+                        
+                        <!-- Name Field -->
+                        <div class="col-md-6">
+                            <div class="form-group">
+                                <label class="form-label fw-bold">Full Name *</label>
+                                <div class="input-group">
+                                    <span class="input-group-text">
+                                        <i class="fas fa-user"></i>
+                                    </span>
+                                    <input type="text" name="name" class="form-control" 
+                                           placeholder="Enter your full name" 
+                                           required 
+                                           value="{{ form_data.name }}">
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Email Field -->
+                        <div class="col-md-6">
+                            <div class="form-group">
+                                <label class="form-label fw-bold">Email Address *</label>
+                                <div class="input-group">
+                                    <span class="input-group-text">
+                                        <i class="fas fa-envelope"></i>
+                                    </span>
+                                    <input type="email" name="email" class="form-control" 
+                                           placeholder="Enter your email" 
+                                           required 
+                                           value="{{ form_data.email }}">
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Phone Field -->
+                        <div class="col-12">
+                            <div class="form-group">
+                                <label class="form-label fw-bold">Phone Number *</label>
+                                <div class="input-group">
+                                    <span class="input-group-text">
+                                        <i class="fas fa-phone"></i>
+                                    </span>
+                                    <input type="tel" name="phone" id="phone" class="form-control" 
+                                           placeholder="Enter your 10-digit phone number" 
+                                           pattern="[0-9]{10}" 
+                                           required 
+                                           value="{{ form_data.phone }}">
+                                    <span class="input-group-text">+91</span>
+                                </div>
+                                <small class="text-muted">Enter 10-digit number without country code</small>
+                                <div class="invalid-feedback" id="phoneError">Please enter a valid 10-digit phone number</div>
+                            </div>
+                        </div>
+                        
+                        <!-- Product Interest -->
+                        <div class="col-12">
+                            <div class="form-group">
+                                <label class="form-label fw-bold">Product Interest</label>
+                                <div class="input-group">
+                                    <span class="input-group-text">
+                                        <i class="fas fa-box"></i>
+                                    </span>
+                                    <select name="product_interest" class="form-select" id="productSelect">
+                                        <option value="">Select a product category</option>
+                                        <option value="Rice" {% if form_data.product_interest == 'Rice' %}selected{% endif %}>Rice & Grains</option>
+                                        <option value="Vegetables" {% if form_data.product_interest == 'Vegetables' %}selected{% endif %}>Fresh Vegetables</option>
+                                        <option value="Fruits" {% if form_data.product_interest == 'Fruits' %}selected{% endif %}>Fresh Fruits</option>
+                                        <option value="Spices" {% if form_data.product_interest == 'Spices' %}selected{% endif %}>Indian Spices</option>
+                                        <option value="Coconut" {% if form_data.product_interest == 'Coconut' %}selected{% endif %}>Coconut Products</option>
+                                        <option value="Pulses" {% if form_data.product_interest == 'Pulses' %}selected{% endif %}>Pulses & Daal</option>
+                                        <option value="Other" {% if form_data.product_interest == 'Other' %}selected{% endif %}>Other/General Inquiry</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Message Field -->
+                        <div class="col-12">
+                            <div class="form-group">
+                                <label class="form-label fw-bold">Your Message *</label>
+                                <div class="input-group">
+                                    <span class="input-group-text align-items-start pt-3">
+                                        <i class="fas fa-comment"></i>
+                                    </span>
+                                    <textarea name="message" class="form-control" 
+                                              rows="5" 
+                                              placeholder="Tell us about your requirements, quantity needed, destination country, and any specific certifications required..." 
+                                              required>{{ form_data.message }}</textarea>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Submit Button -->
+                        <div class="col-12">
+                            <div class="d-flex flex-wrap gap-3 justify-content-center">
+                                <button type="submit" class="btn btn-primary-custom btn-lg px-5">
+                                    <i class="fas fa-paper-plane me-2"></i>Send Message
+                                </button>
+                                <button type="reset" class="btn btn-outline-custom btn-lg">
+                                    <i class="fas fa-redo me-2"></i>Clear Form
+                                </button>
+                            </div>
+                            <p class="text-center text-muted mt-3">
+                                <i class="fas fa-shield-alt me-1"></i>Your information is secure and will not be shared
+                            </p>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Business Hours & Location -->
+<section class="py-5">
+    <div class="container">
+        <div class="row g-5">
+            <!-- Business Hours -->
+            <div class="col-lg-6">
+                <div class="info-card p-4 h-100">
+                    <h3 class="mb-4">
+                        <i class="fas fa-clock me-2 text-primary"></i>Business Hours
+                    </h3>
+                    <div class="business-hours">
+                        <div class="day-row">
+                            <span class="day">Monday - Friday</span>
+                            <span class="time">9:00 AM - 6:00 PM</span>
+                        </div>
+                        <div class="day-row">
+                            <span class="day">Saturday</span>
+                            <span class="time">9:00 AM - 2:00 PM</span>
+                        </div>
+                        <div class="day-row">
+                            <span class="day">Sunday</span>
+                            <span class="time closed">Closed</span>
+                        </div>
+                        <div class="day-row">
+                            <span class="day">Emergency Support</span>
+                            <span class="time emergency">24/7 via WhatsApp</span>
+                        </div>
+                    </div>
+                    <div class="mt-4">
+                        <h5 class="mb-3">Time Zone</h5>
+                        <p class="mb-2">
+                            <i class="fas fa-globe-asia me-2 text-muted"></i>
+                            India Standard Time (IST) - UTC+5:30
+                        </p>
+                        <p class="mb-0">
+                            <i class="fas fa-language me-2 text-muted"></i>
+                            Languages: English, Hindi, Tamil
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Office Location -->
+            <div class="col-lg-6">
+                <div class="info-card p-4 h-100">
+                    <h3 class="mb-4">
+                        <i class="fas fa-map-marker-alt me-2 text-danger"></i>Our Office
+                    </h3>
+                    <div class="location-info mb-4">
+                        <p class="mb-2">
+                            <i class="fas fa-building me-2 text-muted"></i>
+                            <strong>SONAL ENTERPRISES</strong>
+                        </p>
+                        <p class="mb-2">
+                            <i class="fas fa-map-pin me-2 text-muted"></i>
+                            {{ company_info.address }}
+                        </p>
+                        <p class="mb-2">
+                            <i class="fas fa-city me-2 text-muted"></i>
+                            Raigad, Maharashtra, India - 410206
+                        </p>
+                        <p class="mb-0">
+                            <i class="fas fa-flag me-2 text-muted"></i>
+                            Agricultural Export Hub
+                        </p>
+                    </div>
+                    <div class="location-map">
+                        <div class="map-placeholder">
+                            <div class="map-content text-center py-4">
+                                <i class="fas fa-map-marked-alt fa-3x mb-3 text-primary"></i>
+                                <h5>Chennai Export Hub</h5>
+                                <p class="text-muted">Strategically located for global agricultural exports</p>
+                                <a href="https://maps.google.com/?q={{ company_info.address|urlencode }}" 
+                                   target="_blank" 
+                                   class="btn btn-outline-primary btn-sm">
+                                    <i class="fas fa-directions me-1"></i>Get Directions
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ Section -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <p class="text-muted">Quick answers to common questions</p>
+        </div>
+        
+        <div class="row">
+            <div class="col-lg-8 mx-auto">
+                <div class="accordion" id="contactFAQ">
+                    <!-- FAQ Item 1 -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                <i class="fas fa-shipping-fast me-2"></i>What's the minimum order quantity?
+                            </button>
+                        </h2>
+                        <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#contactFAQ">
+                            <div class="accordion-body">
+                                Minimum order quantity varies by product. For bulk exports, we typically start from 20ft containers (approx. 20-24 MT). For smaller quantities, please contact us for customized solutions.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- FAQ Item 2 -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                <i class="fas fa-file-contract me-2"></i>What documents do you provide?
+                            </button>
+                        </h2>
+                        <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#contactFAQ">
+                            <div class="accordion-body">
+                                We provide complete export documentation including commercial invoice, packing list, bill of lading, certificate of origin, phytosanitary certificate, and other required certifications.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- FAQ Item 3 -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                <i class="fas fa-clock me-2"></i>How long does shipping take?
+                            </button>
+                        </h2>
+                        <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#contactFAQ">
+                            <div class="accordion-body">
+                                Shipping time depends on destination and mode of transport. Air freight: 3-7 days, Sea freight: 15-45 days, Land transport: 2-10 days. We provide exact timelines based on your requirements.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- FAQ Item 4 -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                                <i class="fas fa-certificate me-2"></i>Are your products certified?
+                            </button>
+                        </h2>
+                        <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#contactFAQ">
+                            <div class="accordion-body">
+                                Yes, all our products meet international quality standards. We have ISO, HACCP, and GLOBALG.A.P certifications. We can also obtain specific country-wise certifications as required.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Final CTA -->
+<section class="py-5" style="background: linear-gradient(135deg, var(--primary) 0%, #1a2a4a 100%);">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-8">
+                <h3 class="text-white mb-3">Ready to Start Exporting?</h3>
+                <p class="text-light mb-0">Contact us today for competitive pricing, samples, and expert guidance.</p>
+            </div>
+            <div class="col-lg-4 text-lg-end text-center">
+                <a href="tel:{{ company_info.phone|cut:' ' }}" class="btn btn-primary-custom me-2 bg-white text-primary">
+                    <i class="fas fa-phone me-2"></i>Call Now
+                </a>
+                <a href="https://wa.me/{{ company_info.whatsapp_number }}" target="_blank" class="btn btn-success">
+                    <i class="fab fa-whatsapp me-2"></i>WhatsApp
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+    /* Contact Page Specific Styles */
+    .contact-hero-section {
+        background: linear-gradient(rgba(20, 33, 61, 0.9), rgba(20, 33, 61, 0.9)),
+                    url('https://images.unsplash.com/photo-1557804506-669a67965ba0?ixlib=rb-1.2.1&auto=format&fit=crop&w=1600&q=80');
+        background-size: cover;
+        background-position: center;
+        color: white;
+    }
+    
+    .hero-badge .badge-transport {
+        background: rgba(255, 255, 255, 0.15);
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        padding: 10px 20px;
+        border-radius: 25px;
+        font-weight: 500;
+    }
+    
+    .contact-stats {
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+        border-radius: 20px;
+        padding: 20px;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+    
+    .stat-card {
+        background: rgba(255, 255, 255, 0.05);
+        border-radius: 15px;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        transition: all 0.3s ease;
+    }
+    
+    .stat-card:hover {
+        background: rgba(255, 255, 255, 0.1);
+        transform: translateY(-5px);
+    }
+    
+    .text-gradient {
+        background: linear-gradient(45deg, var(--accent), #6ae2ff);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+    }
+    
+    /* Contact Method Cards */
+    .contact-method-card {
+        background: white;
+        border-radius: 15px;
+        border: 1px solid var(--card);
+        box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        transition: all 0.3s ease;
+    }
+    
+    .contact-method-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+    }
+    
+    .icon-circle-lg {
+        width: 80px;
+        height: 80px;
+        border-radius: 50%;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 1rem;
+    }
+    
+    /* Contact Form */
+    .contact-form-wrapper {
+        background: white;
+        border-radius: 20px;
+        padding: 40px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        border: 1px solid var(--card);
+    }
+    
+    .form-group {
+        margin-bottom: 1.5rem;
+    }
+    
+    .input-group {
+        border-radius: 10px;
+        overflow: hidden;
+    }
+    
+    .input-group-text {
+        background: var(--background);
+        border: 1px solid var(--card);
+        color: var(--text-sub);
+    }
+    
+    .form-control, .form-select {
+        border: 1px solid var(--card);
+        padding: 12px 15px;
+        border-radius: 0;
+    }
+    
+    .form-control:focus, .form-select:focus {
+        border-color: var(--secondary);
+        box-shadow: 0 0 0 0.25rem rgba(78, 168, 228, 0.25);
+    }
+    
+    /* Business Hours */
+    .info-card {
+        background: white;
+        border-radius: 15px;
+        border: 1px solid var(--card);
+        box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    }
+    
+    .business-hours {
+        background: var(--background);
+        border-radius: 10px;
+        padding: 20px;
+    }
+    
+    .day-row {
+        display: flex;
+        justify-content: space-between;
+        padding: 10px 0;
+        border-bottom: 1px solid var(--card);
+    }
+    
+    .day-row:last-child {
+        border-bottom: none;
+    }
+    
+    .day {
+        font-weight: 500;
+    }
+    
+    .time {
+        color: var(--text-sub);
+    }
+    
+    .closed {
+        color: #dc3545;
+    }
+    
+    .emergency {
+        color: var(--accent);
+        font-weight: 500;
+    }
+    
+    /* Location Map */
+    .location-map {
+        border-radius: 10px;
+        overflow: hidden;
+    }
+    
+    .map-placeholder {
+        background: linear-gradient(135deg, var(--background) 0%, #e9ecef 100%);
+        border: 2px dashed var(--card);
+        border-radius: 10px;
+    }
+    
+    /* FAQ */
+    .accordion-button {
+        background: white;
+        color: var(--primary);
+        font-weight: 500;
+        padding: 15px 20px;
+    }
+    
+    .accordion-button:not(.collapsed) {
+        background: var(--secondary);
+        color: white;
+        box-shadow: none;
+    }
+    
+    .accordion-button:focus {
+        border-color: var(--secondary);
+        box-shadow: 0 0 0 0.25rem rgba(78, 168, 228, 0.25);
+    }
+    
+    .accordion-item {
+        border: 1px solid var(--card);
+        border-radius: 10px !important;
+        margin-bottom: 10px;
+        overflow: hidden;
+    }
+    
+    .accordion-item:first-of-type {
+        border-top-left-radius: 10px;
+        border-top-right-radius: 10px;
+    }
+    
+    .accordion-item:last-of-type {
+        border-bottom-left-radius: 10px;
+        border-bottom-right-radius: 10px;
+    }
+    
+    /* Alerts */
+    .alert-container {
+        margin-bottom: 2rem;
+    }
+    
+    .alert {
+        border-radius: 10px;
+        border: none;
+        padding: 15px 20px;
+    }
+    
+    /* Responsive Design */
+    @media (max-width: 768px) {
+        .contact-hero-section .hero-title {
+            font-size: 2rem;
+        }
+        
+        .contact-form-wrapper {
+            padding: 20px;
+        }
+        
+        .contact-method-card {
+            margin-bottom: 20px;
+        }
+        
+        .stat-card h4 {
+            font-size: 1.5rem;
+        }
+    }
+</style>
+
+<script>
+    // Phone Number Validation
+    document.addEventListener('DOMContentLoaded', function() {
+        const phoneInput = document.getElementById('phone');
+        const phoneError = document.getElementById('phoneError');
+        
+        phoneInput.addEventListener('input', function(e) {
+            // Remove any non-digit characters
+            let value = e.target.value.replace(/\D/g, '');
+            
+            // Limit to 10 digits
+            if (value.length > 10) {
+                value = value.slice(0, 10);
+            }
+            
+            // Update input value
+            e.target.value = value;
+            
+            // Validate
+            if (value.length === 10) {
+                phoneInput.classList.remove('is-invalid');
+                phoneError.style.display = 'none';
+            } else {
+                phoneInput.classList.add('is-invalid');
+                phoneError.style.display = 'block';
+            }
+        });
+        
+        // Form validation on submit
+        const contactForm = document.getElementById('contactForm');
+        contactForm.addEventListener('submit', function(e) {
+            let isValid = true;
+            
+            // Validate phone
+            if (phoneInput.value.length !== 10) {
+                phoneInput.classList.add('is-invalid');
+                phoneError.style.display = 'block';
+                isValid = false;
+            }
+            
+            // Validate required fields
+            const requiredFields = contactForm.querySelectorAll('[required]');
+            requiredFields.forEach(field => {
+                if (!field.value.trim()) {
+                    field.classList.add('is-invalid');
+                    isValid = false;
+                } else {
+                    field.classList.remove('is-invalid');
+                }
+            });
+            
+            if (!isValid) {
+                e.preventDefault();
+                // Scroll to first error
+                const firstError = contactForm.querySelector('.is-invalid');
+                if (firstError) {
+                    firstError.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                    firstError.focus();
+                }
+            }
+        });
+        
+        // Clear validation on field focus
+        contactForm.querySelectorAll('input, textarea, select').forEach(field => {
+            field.addEventListener('focus', function() {
+                this.classList.remove('is-invalid');
+            });
+        });
+        
+        // Auto-populate product interest if coming from product page
+        const urlParams = new URLSearchParams(window.location.search);
+        const productParam = urlParams.get('product');
+        if (productParam) {
+            const productSelect = document.getElementById('productSelect');
+            const decodedProduct = decodeURIComponent(productParam);
+            
+            // Try to match with existing options
+            for (let i = 0; i < productSelect.options.length; i++) {
+                if (productSelect.options[i].text.toLowerCase().includes(decodedProduct.toLowerCase()) ||
+                    decodedProduct.toLowerCase().includes(productSelect.options[i].text.toLowerCase())) {
+                    productSelect.value = productSelect.options[i].value;
+                    break;
+                }
+            }
+            
+            // If no match found, set custom text input if it exists
+            const productInput = document.querySelector('input[name="product_interest"]');
+            if (productInput) {
+                productInput.value = decodedProduct;
+            }
+        }
+        
+        // Counter Animation
+        const counters = document.querySelectorAll('.counter');
+        counters.forEach(counter => {
+            const target = parseInt(counter.textContent.replace('+', ''));
+            counter.textContent = '0';
+            
+            const updateCounter = () => {
+                const current = parseInt(counter.textContent);
+                const increment = target / 100;
+                
+                if (current < target) {
+                    counter.textContent = Math.ceil(current + increment);
+                    setTimeout(updateCounter, 20);
+                } else {
+                    counter.textContent = target + (counter.textContent.includes('+') ? '+' : '');
+                }
+            };
+            
+            // Start counter when in viewport
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        updateCounter();
+                        observer.unobserve(entry.target);
+                    }
+                });
+            });
+            
+            observer.observe(counter);
+        });
+    });
+</script>
+{% endblock %}
